@@ -8,6 +8,9 @@ Python — Data cleaning & Exploratory Data Analysis (Pandas, Matplotlib, Seabor
 
 Power BI — Interactive dashboard with Italian theme
 
+### 📸 Dashboard Preview
+![Pizza Sales Dashboard](Dashboard.png)
+
 ## 📊 Key Insights
 
 Total Revenue: $817,860 | Total Orders: 21,350 | Total Pizzas Sold: 49,574
